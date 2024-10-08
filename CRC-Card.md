@@ -2,7 +2,7 @@
 User_abstract
 | **Responsibilities**                                | **Collaborators**               |
 |-----------------------------------------------------|---------------------------------|
-| - Store user information <br>- Authenticate credentials<br>- Track login status | - AuthService<br>- Database |
+| -  <br>- Authenticate credentials<br>- Track login status | - Entrant<br>- |
 
 Entrant
 | **Responsibilities**                                | **Collaborators**               |
