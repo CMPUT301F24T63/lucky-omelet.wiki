@@ -14,7 +14,14 @@ Turn off notification<br>
 accept/decline an invitation (sign up)<br>
 Join waiting list  by scanning the QR code<br>
 identified by my device<br> 
-| Entrant<br>|
+| Administrator<br>
+QR code<br>
+Event<br>
+Waiting_list<br>
+Selected_entrants_list<br>
+Cancelled_entrants_list<br>
+Final_sign_up_list<br>
+<br>|
 
 Organizer
 | **Responsibilities**                                | **Collaborators**               |
