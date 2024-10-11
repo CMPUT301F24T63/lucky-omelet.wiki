@@ -3,7 +3,9 @@ Entrant
 | **Responsibilities**                                | **Collaborators**               |
 |-----------------------------------------------------|---------------------------------|
 |Show events that Entrant took part in
-Store user information (name, email, contact information, profile picture)<br>Update/remove information<br>Generate profile image by name (as default)<br>Show event details by QR code<br>join the waiting list (record position)<br>Exit the waiting list<br>Get notification when win/lose <br>Turn off notification<br>accept/decline an invitation (sign up)<br>Join waiting list  by scanning the QR code<br>identified by my device<br> 
+Store user information (name, email, contact information, profile picture)
+Update/remove information<br>Generate profile image by name (as default)
+Show event details by QR code<br>join the waiting list (record position)<br>Exit the waiting list<br>Get notification when win/lose <br>Turn off notification<br>accept/decline an invitation (sign up)<br>Join waiting list  by scanning the QR code<br>identified by my device<br> 
 | Administrator<br>
 QR code<br>
 Event<br>
