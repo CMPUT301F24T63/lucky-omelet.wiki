@@ -8,8 +8,8 @@ Entrant
 |Show event details by QR code<br>join the waiting list (record position)|Waiting_list
 |Exit the waiting list<br>Get notification when win/lose <br>Turn off notification|Selected_entrants_list
 | Accept/decline an invitation (sign up)|Cancelled_entrants_list
-|Join the waiting list  by scanning the QR code
-|identified by my device<br> |Final_sign_up_list
+|Join the waiting list  by scanning the QR code|Final_sign_up_list
+|identified by my device<br> ||
 
 
 
