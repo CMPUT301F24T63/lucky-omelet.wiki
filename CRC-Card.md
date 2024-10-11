@@ -2,14 +2,15 @@
 Entrant
 | **Responsibilities**                                | **Collaborators**               |
 |-----------------------------------------------------|---------------------------------|
-|Show events that Entrant took part in Store user information (name, email, contact information, profile picture)
+|Show events that the Entrant took part in | Administrator<br>|
+|Store user information (name, email, contact information, profile picture)
 |Update/remove information<br>Generate profile image by name (as default)
 |Show event details by QR code<br>join the waiting list (record position)
 |Exit the waiting list<br>Get notification when win/lose <br>Turn off notification
-|accept/decline an invitation (sign up)
-|Join waiting list  by scanning the QR code
+| Accept/decline an invitation (sign up)
+|Join the waiting list  by scanning the QR code
 |identified by my device<br> 
-| Administrator<br>
+
 QR code<br>
 Event<br>
 Waiting_list<br>
