@@ -2,9 +2,9 @@
 EntrantActivity
 | **Responsibilities**                                | **Collaborators**               |
 |--------------------------------------------------------|------------------------------------|
-|Show events that the Entrant took part in | Administrator|
-|Store user information (name, email, contact information, profile picture)|QR code
-|Update/remove information<br>Generate profile image by name (as default)|Event
+|Recognizes user by device | EntrantProfileActivity|
+|Displays profile information (including name, email, contact information, profile picture)|EntrantEventActivity|
+|Displays Edit_button for user to edit the profile in EntrantProfileActivity|EventDB|
 |Show event details by QR code<br>join the waiting list (record position)|Waiting_list
 |Exit the waiting list<br>Get notification when win/lose <br>Turn off notification|Selected_entrants_list
 | Accept/decline an invitation (sign up)|Cancelled_entrants_list
