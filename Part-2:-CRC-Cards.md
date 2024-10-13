@@ -43,13 +43,12 @@ EntrantEventController
 |-----------------------------------------------------|---------------------------------|
 |Gets the users position when joining waiting list, store it in EntrantDB|EntrantDB|
 |Gets and keeps the user profile information in EntrantDB|EventDB|
-|Gets and keeps the list of event that user browsed in EntrantDB|EntrantEventActionFragment|
+|Tells EntrantDB to update the event details whether the user declines or accepts the invitation|EntrantEventActionFragment|
 |Gets all the events from the EventDB|Entrant|
 |Gets and keeps whether user in the waiting list for each Event in EntrantDB|Event|
 |Gets and keeps whether user signed up for each Event in EntrantDB||
 |Gets and keeps whether user decline the invitation for each Event in EntrantDB||
 |Tells EntrantDB to update the event detail whether the user is in the waiting list||
-|Tells EntrantDB to update the event details whether the user declines or accepts the invitation||
 |Tell EventDB to update the waiting list||
 |Tell EventDB to update Chosen_list||
 |Tell EventDB to update Cancelled_list||
