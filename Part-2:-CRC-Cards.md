@@ -16,3 +16,18 @@ EntranProfileActivity
 |Displays a button that allows the user to edit the profile|AdminController|
 |Validates any editing|Entrant|
 |Generates profile image by name if no image is provided||
+
+EntrantEvent
+| **Responsibilities**                                | **Collaborators**               |
+|-----------------------------------------------------|---------------------------------|
+|Displays all the events |EventDB|
+|Displays a button that starts the QR code scanner |EventActivity|
+|Users can click on an event and join the waiting list, Also check if the waiting list has reached the limit|QRcodeFragment|
+|Users can click on an event and exit the waiting list|OrganizerEventActivity|
+|Accepts invitation once selected (sign up)|EntrantActivity|
+|Declines an Invitation|Entrant|
+|Displays a button that show a list a notification||
+|Displays a button that allow user to turn off the notification||
+
+
+
