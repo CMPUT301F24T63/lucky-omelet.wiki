@@ -120,4 +120,8 @@ OrganizerEventCreateFragment
 |Verify the information|EventDBController|
 |Generate a unique QR code for the event|Event|
 
+| **Responsibilities**                                | **Collaborators**               |
+|-----------------------------------------------------|---------------------------------|
+|||
+|||
 
