@@ -17,7 +17,7 @@ EntranProfileActivity
 |Validates any editing|Entrant|
 |Generates profile image by name if no image is provided||
 
-EntrantEvent
+EntrantEventActivity
 | **Responsibilities**                                | **Collaborators**               |
 |-----------------------------------------------------|---------------------------------|
 |Displays all the events |EventDB|
@@ -27,11 +27,27 @@ EntrantEvent
 |Accepts invitation once selected (sign up)|EntrantActivity|
 |Declines an Invitation|Entrant|
 |Displays a button that shows a list a notifications ||
-|Displays a button that allow the user to turn off the notification||
+|Displays a button that allows the user to turn off the notification||
 
 EntrantEventActionFragment
 | **Responsibilities**                                | **Collaborators**               |
 |-----------------------------------------------------|---------------------------------|
+|Displays detail of Event|EventDB|
+|Displays button that allows Entrant to join the waiting list|EntrantDB|
+|Displays button that allows Entrant to exit the waiting list|Entrant|
+|Displays button that allows Entrant to accept the invitation if selected||
+|Displays button that allows Entrant to decline the invitation if selected||
+
+EntrantEventController
+| **Responsibilities**                                | **Collaborators**               |
+|-----------------------------------------------------|---------------------------------|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
 |||
 |||
 |||
