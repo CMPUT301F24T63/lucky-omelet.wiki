@@ -1,6 +1,7 @@
 ## All_User
 Entrant
 | **Responsibilities**                                | **Collaborators**               |
+|-----------------------------------------------------|---------------------------------|
 |Show events that the Entrant took part in | Administrator<br>|
 |Store user information (name, email, contact information, profile picture)|QR code
 |Update/remove information<br>Generate profile image by name (as default)|Event
