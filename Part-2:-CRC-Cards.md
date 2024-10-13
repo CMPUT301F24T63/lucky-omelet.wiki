@@ -1,8 +1,8 @@
-## All_User
-Entrant
+## Entrant
+EntrantActivity
 | **Responsibilities**                                | **Collaborators**               |
-|-----------------------------------------------------|---------------------------------|
-|Show events that the Entrant took part in | Administrator<br>|
+|--------------------------------------------------------|------------------------------------|
+|Show events that the Entrant took part in | Administrator|
 |Store user information (name, email, contact information, profile picture)|QR code
 |Update/remove information<br>Generate profile image by name (as default)|Event
 |Show event details by QR code<br>join the waiting list (record position)|Waiting_list
