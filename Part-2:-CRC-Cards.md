@@ -26,8 +26,12 @@ EntrantEvent
 |Users can click on an event and exit the waiting list|OrganizerEventActivity|
 |Accepts invitation once selected (sign up)|EntrantActivity|
 |Declines an Invitation|Entrant|
-|Displays a button that show a list a notification||
-|Displays a button that allow user to turn off the notification||
+|Displays a button that shows a list a notifications ||
+|Displays a button that allow the user to turn off the notification||
 
-
-
+EntrantEventActionFragment
+| **Responsibilities**                                | **Collaborators**               |
+|-----------------------------------------------------|---------------------------------|
+|||
+|||
+|||
