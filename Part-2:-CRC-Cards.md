@@ -9,8 +9,10 @@ EntrantActivity
 |Displays a button that allows the user to create a facility profile to get the role of Organizer|Entrant|
 |Displays a button that allows the user to create a facility profile to get the role of Organizer|EntrantDB|
 
-
-Lottery_system
+EntranProfileActivity
 | **Responsibilities**                                | **Collaborators**               |
 |-----------------------------------------------------|---------------------------------|
-|Store user information<br> | Entrant<br>|
+|Displays profile information (including name, email, contact information, profile picture) | EntrantDB|
+|Displays a button that allows the user to edit the profile|AdminController|
+|Validates any editing|Entrant|
+|Generates profile image by name if no image is provided||
