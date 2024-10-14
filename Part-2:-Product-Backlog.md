@@ -24,7 +24,7 @@ US 01.08.01 | As an entrant, I want to be warned before joining a waiting list t
 US 02.01.02 | As an organizer, I want to store hash data of the generated QR code in my database. | Medium | 3
 US 02.04.01 | As an organizer, I want to upload an event poster to provide visual information to entrants. | Medium | 3
 US 02.04.02 | As an organizer, I want to update an event poster to provide visual information to entrants. | Medium | 3
-US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | Low | 3
+US 01.01.01(https://github.com/CMPUT301F24T63/lucky-omelet/issues/1) | As an entrant, I want to join the waiting list for a specific event. | Low | 3
 US 01.02.01 | As an entrant, I want to provide my personal information such as name, email, and optional phone number in the app. | Low | 3
 US 01.04.01 | As an entrant, I want to receive a notification when chosen from the waiting list (when I "win" the lottery). | Low | 3
 US 01.05.02 | As an entrant, I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | Low | 3
