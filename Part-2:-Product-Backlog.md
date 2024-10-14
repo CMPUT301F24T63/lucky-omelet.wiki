@@ -49,6 +49,7 @@ US 01.02.02 | As an entrant, I want to update information such as name, email, a
 US 01.03.02 | As an entrant, I want to remove my profile picture if needed. | Low | 2
 US 01.04.02 | As an entrant, I want to receive a notification if not chosen on the app (when I "lose" the lottery). | Low | 2
 US 01.04.03 | As an entrant, I want to opt out of receiving notifications from organizers and admin. | Low | 2
+US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event. | Low | 2
 
 
 <!--EndFragment-->
