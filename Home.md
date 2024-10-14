@@ -20,7 +20,7 @@ Members:
 * part 2:
   - [Product Backlog]()
   - [Story board]()
-  - [CRC Cards]()
+  - [CRC Cards](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-2:-CRC-Cards)
 
 
 
