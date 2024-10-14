@@ -267,5 +267,5 @@ Event
 |Keeps a canceled list for canceled entrants|QRcodeFragment|
 |Keeps a final list of the entrants that will participate in the event|EntrantDB|
 |Keeps QR code for the event|Event|
-|Keeps entrant’s information and status|Entrant|
+|Keeps entrant’s information and status||
 
