@@ -5,6 +5,24 @@ Welcome to the lucky-omelet wiki!
 We are aiming to make an event-lottery app. It allows users to create an event, joining the waiting list of an event, and apply a lottery system to decide which users can sign up for the event.
 
 Members:
-|----------|-----|
-|CCID|Github Username|
+|**CCID**|**Github Username**|
+|--------|-------------------|
+|weibo2|Newvber|
+|rjjohn1|reubenjosephjohn|
+|zjiang10|HxJ0001|
+|dingjing|StevenYang23|
+|plzhang|plzhn|
+|ljiao|longfeiCA|
+
+## Project Milestones
+* part 1:
+  - [team.txt](https://github.com/CMPUT301F24T63/lucky-omelet/blob/main/doc/team.txt)
+* part 2:
+  - [Product Backlog]()
+  - [Story board]()
+  - [CRC Cards]()
+
+
+
+
 
