@@ -24,6 +24,10 @@ US 01.08.01 | As an entrant, I want to be warned before joining a waiting list t
 US 02.01.02 | As an organizer, I want to store hash data of the generated QR code in my database. | Medium | 3
 US 02.04.01 | As an organizer, I want to upload an event poster to provide visual information to entrants. | Medium | 3
 US 02.04.02 | As an organizer, I want to update an event poster to provide visual information to entrants. | Medium | 3
+US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | Low | 3
+US 01.02.01 | As an entrant, I want to provide my personal information such as name, email, and optional phone number in the app. | Low | 3
+US 01.04.01 | As an entrant, I want to receive a notification when chosen from the waiting list (when I "win" the lottery). | Low | 3
+US 01.05.02 | As an entrant, I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | Low | 3
 US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list. | Low | 3
 US 02.03.01 | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. | Low | 3
 US 02.05.01 | As an organizer, I want to send a notification to chosen entrants to sign up for events. | Low | 3
@@ -42,10 +46,6 @@ US 03.04.01 | As an administrator, I want to be able to browse events. | Low | 3
 US 03.05.01 | As an administrator, I want to be able to browse profiles. | Low | 3
 US 03.06.01 | As an administrator, I want to be able to browse images. | Low | 3
 US 03.07.01 | As an administrator, I want to remove facilities that violate app policy. | Low | 3
-US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | Low | 3
-US 01.02.01 | As an entrant, I want to provide my personal information such as name, email, and optional phone number in the app. | Low | 3
-US 01.04.01 | As an entrant, I want to receive a notification when chosen from the waiting list (when I "win" the lottery). | Low | 3
-US 01.05.02 | As an entrant, I want to be able to accept the invitation to register/sign up when chosen to participate in an event. | Low | 3
 US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | Low | 2
 US 01.02.02 | As an entrant, I want to update information such as name, email, and contact information on my profile. | Low | 2
 US 01.03.02 | As an entrant, I want to remove my profile picture if needed. | Low | 2
