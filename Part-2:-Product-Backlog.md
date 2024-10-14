@@ -18,7 +18,9 @@ US 01.03.03 | As an entrant, I want my profile picture to be deterministically g
 US 01.05.01 | As an entrant, I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up. | Medium | 4
 US 01.06.01 | As an entrant, I want to view event details within the app by scanning the promotional QR code. | Medium | 4
 US 01.06.02 | As an entrant, I want to be able to sign up for an event by scanning the QR code. | Medium | 4
+US 02.02.03 | As an organizer, I want to enable or disable the geolocation requirement for my event. | Medium | 4
 US 01.03.01 | As an entrant, I want to upload a profile picture for a more personalized experience. | Medium | 3
+US 01.08.01 | As an entrant, I want to be warned before joining a waiting list that requires geolocation. | Medium | 3
 US 02.01.02 | As an organizer, I want to store hash data of the generated QR code in my database. | Medium | 3
 US 02.04.01 | As an organizer, I want to upload an event poster to provide visual information to entrants. | Medium | 3
 US 02.04.02 | As an organizer, I want to update an event poster to provide visual information to entrants. | Medium | 3
@@ -47,7 +49,7 @@ US 01.02.02 | As an entrant, I want to update information such as name, email, a
 US 01.03.02 | As an entrant, I want to remove my profile picture if needed. | Low | 2
 US 01.04.02 | As an entrant, I want to receive a notification if not chosen on the app (when I "lose" the lottery). | Low | 2
 US 01.04.03 | As an entrant, I want to opt out of receiving notifications from organizers and admin. | Low | 2
-US 01.08.01 | As an entrant, I want to be warned before joining a waiting list that requires geolocation. | Low | 2
+
 
 <!--EndFragment-->
 </body>
