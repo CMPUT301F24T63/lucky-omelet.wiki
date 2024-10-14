@@ -21,6 +21,8 @@ Members:
   - [Product Backlog]()
   - [Story board]()
   - [CRC Cards](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-2:-CRC-Cards)
+  - [Addressing Feedback](https://github.com/CMPUT301F24T63/lucky-omelet/issues)
+  - 
 
 
 
