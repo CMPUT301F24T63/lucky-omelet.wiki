@@ -19,7 +19,7 @@ We are aiming to make an event-lottery app. It allows users to create an event, 
   - [team.txt](https://github.com/CMPUT301F24T63/lucky-omelet/blob/main/doc/team.txt)
 * part 2:
   - [Product Backlog](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-2:-Product-Backlog)
-  - [Story board]()
+  - [Story board](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/UI-Mockup-and-Description)
   - [CRC Cards](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-2:-CRC-Cards)
   - [Addressing Feedback](https://github.com/CMPUT301F24T63/lucky-omelet/issues)
   - [Project Board](https://github.com/orgs/CMPUT301F24T63/projects/1)
