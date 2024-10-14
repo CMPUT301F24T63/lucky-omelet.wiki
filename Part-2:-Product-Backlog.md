@@ -24,6 +24,8 @@ US 01.08.01 | As an entrant, I want to be warned before joining a waiting list t
 US 02.01.02 | As an organizer, I want to store hash data of the generated QR code in my database. | Medium | 3
 US 02.04.01 | As an organizer, I want to upload an event poster to provide visual information to entrants. | Medium | 3
 US 02.04.02 | As an organizer, I want to update an event poster to provide visual information to entrants. | Medium | 3
+US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list. | Low | 3
+US 02.03.01 | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list. | Low | 3
 US 02.05.01 | As an organizer, I want to send a notification to chosen entrants to sign up for events. | Low | 3
 US 02.06.01 | As an organizer, I want to view a list of all chosen entrants who are invited to apply. | Low | 3
 US 02.06.02 | As an organizer, I want to see a list of all the cancelled entrants. | Low | 3
