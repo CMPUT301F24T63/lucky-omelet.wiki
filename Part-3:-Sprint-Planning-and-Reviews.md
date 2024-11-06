@@ -15,6 +15,10 @@
 - [x] Steven
 - [x] Weibo
 - [x] Zhen
+
+### Work completed:
+### Work not completed
+### What could be improved?
     
 # Sprint 2: October 25-31
 ## User stories are planned
@@ -34,6 +38,10 @@
 - [x] Steven
 - [x] Weibo
 - [x] Zhen
+
+### Work completed:
+### Work not completed
+### What could be improved?
    
 # Sprint 3: November 1-8
 ## User stories are planned
@@ -53,3 +61,7 @@
 - [x] Steven
 - [x] Weibo
 - [x] Zhen
+
+### Work completed:
+### Work not completed
+### What could be improved?
