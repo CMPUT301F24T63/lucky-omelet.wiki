@@ -25,6 +25,7 @@
 * LongFei: Backend, database
 * Peilun ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.01.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)), ([US 02.03.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/22))
 * Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30))
+* Steven: XML
 * Weibo: XML
 * Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19))
 
