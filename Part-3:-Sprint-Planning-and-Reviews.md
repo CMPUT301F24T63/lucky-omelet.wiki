@@ -5,7 +5,7 @@
 * Reuben
 * Steven
 * Weibo
-* Zhen
+* Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19)]
 
 ## Sprint Review
 ### Attendance:
@@ -27,6 +27,13 @@
 
 
 ## Sprint Review
+### Attendance:
+- [x] LongFei
+- [x] Peilun
+- [x] Reuben
+- [x] Steven
+- [x] Weibo
+- [x] Zhen
    
 # Sprint 3: November 1-8
 ## User stories are planned
@@ -39,3 +46,10 @@
 
 
 ## Sprint Review
+### Attendance:
+- [x] LongFei
+- [x] Peilun
+- [x] Reuben
+- [x] Steven
+- [x] Weibo
+- [x] Zhen
