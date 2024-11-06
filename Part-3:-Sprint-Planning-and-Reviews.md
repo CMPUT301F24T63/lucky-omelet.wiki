@@ -2,10 +2,10 @@
 ## User stories are planned
 * LongFei 
 * Peilun
-* Reuben (User Story: [US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20))
+* Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30)),
 * Steven
 * Weibo
-* Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19))
+* Zhen ([US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19))
 
 ## Sprint Review
 ### Attendance:
