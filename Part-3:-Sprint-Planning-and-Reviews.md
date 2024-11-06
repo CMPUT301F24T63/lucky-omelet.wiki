@@ -19,7 +19,7 @@
 * Zhen
 
 
-##Sprint Review
+## Sprint Review
    
 # Sprint 2: November 1-8
 ## User stories are planned
@@ -31,4 +31,4 @@
 * Zhen
 
 
-##Sprint Review
+## Sprint Review
