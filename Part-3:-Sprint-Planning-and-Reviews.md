@@ -5,7 +5,7 @@
 * Reuben
 * Steven
 * Weibo
-* Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19)])
+* Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19)
 
 ## Sprint Review
 ### Attendance:
