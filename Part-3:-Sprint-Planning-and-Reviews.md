@@ -2,7 +2,7 @@
 ## User stories are planned
 * LongFei 
 * Peilun
-* Reuben
+* Reuben (User Story: [US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20))
 * Steven
 * Weibo
 * Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19))
