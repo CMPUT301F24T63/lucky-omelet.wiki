@@ -8,7 +8,14 @@
 * Zhen
 
 ## Sprint Review
-
+### Attendance:
+- [x] LongFei
+- [x] Peilun
+- [x] Reuben
+- [x] Steven
+- [x] Weibo
+- [x] Zhen
+    
 # Sprint 2: October 25-31
 ## User stories are planned
 * LongFei
