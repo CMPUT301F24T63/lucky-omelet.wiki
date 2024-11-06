@@ -1,6 +1,6 @@
 # Sprint 1: October 20-24
 ## User stories are planned
-* LongFei *(User Story: US 04.01.01, Estimated Time: 10 hours)*
+* LongFei ([User Story: US 04.01.01](#))
 * Peilun
 * Reuben
 * Steven
