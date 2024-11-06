@@ -11,7 +11,7 @@
 ### Attendance:
 - [x] LongFei
 - [x] Peilun
-- [x] Reuben
+- [x] Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30))
 - [x] Steven
 - [x] Weibo
 - [x] Zhen
@@ -24,7 +24,7 @@
 ## User stories are planned
 * LongFei
 * Peilun
-* Reuben
+* Reuben ([US 02.05.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/27)), ([US 02.06.04](https://github.com/CMPUT301F24T63/lucky-omelet/issues/31)), 
 * Steven
 * Weibo
 * Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19))
