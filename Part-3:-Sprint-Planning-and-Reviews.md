@@ -28,7 +28,7 @@
 * Reuben
 * Steven
 * Weibo
-* Zhen: Complete the UML diagram.
+* Zhen: Complete the UML diagram. 
 
 
 ## Sprint Review
