@@ -18,7 +18,9 @@
 
 ### Work completed:
 * LongFei: Work Completed. 
+* Most part of the XML
 ### Work not completed
+* Some part of the implementation of the User story depends on later part implementation and database
 ### What could be improved?
 * LongFei: Need test files to verity the correctness of user operations. 
     
@@ -43,6 +45,10 @@
 
 ### Work completed: 
 * Longfei: Backend tests are done; Backend logic is verified. Can correctly write control data to database (except notifications). Mock up data are created. 
+* Profile action
+* Static Control and mock data
+* Event,facility,user profile and member lists
+* Implementation of the User story in week 1 and week 2
 ### Work not completed
 * Code documentation
 * Test cases
@@ -71,6 +77,7 @@
 ### Work completed:
 * Longfei: After debugging with Steven, database writing and reading are fully functional. Help with frontend development. 
 ### Work not completed
-* 
+* Add notification setting field in User class
+* Add waiting list limit
 ### What could be improved?
 * Longfei: Notification database structure should allow multiple notifications for one user:event pair.  
