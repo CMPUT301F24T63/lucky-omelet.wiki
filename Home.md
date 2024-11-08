@@ -25,6 +25,7 @@ We are aiming to make an event-lottery app. It allows users to create an event, 
   - [Project Board](https://github.com/orgs/CMPUT301F24T63/projects/1)
 * part 3:
   - [Addressing Feedback](https://github.com/CMPUT301F24T63/lucky-omelet/issues)
+  - [Code Documentation] (https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Code-Documentation)
   - [UML](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part3-UML)
   - [Sprint Planning and Reviews](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-3:-Sprint-Planning-and-Reviews)
 
