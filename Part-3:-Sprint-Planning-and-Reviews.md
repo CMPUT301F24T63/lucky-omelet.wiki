@@ -71,6 +71,7 @@ Responded to feedback by shifting AllEvent list to separate activity/screen to r
 * Longfei: Design new database structure for notifications, and continue working on reading data from database. 
 * Peilun: Integration to be able to read/write event data from database. Add intent tests for existing requirements.
 * Steven: Add proper constraints.
+* Weibo: respong to feedback on layout and font
 * Fixed bottom navigation bar to navigate between the 4 Lists and added unit tests for to ensure the lists are populated correctly.
    
 # Sprint 3: November 1-8
