@@ -39,7 +39,7 @@ Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEvent
 Created interfaces (AllEventActivity.java, MapDialogFragment.java, ManageEventMembersDialogFragment.java)
 Extended existing interfaces by adding geolocation toggle, input validation to disallow empty string inputs besides WaitingList size, Added arguments to QRCodeDialog to only display hashcode text and Publish Event button from CreateEventActivity (and not ViewEventActivity).
 Responded to feedback by shifting AllEvent list to separate activity/screen to reduce clutter, shifting Upload Image Button to Creating/Editing Event, Join button is only displayed for non-enrolled Entrants)
-* Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30))
+* Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30)) Fix Bottom Navigation bar and Add unit tests to ensure that Waiting List, Chosen List, Cancelled List and Final List are populated and displayed correctly.
 * Steven: XML
 * Weibo: XML
 * Zhen (User Story: [US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19))
@@ -69,13 +69,14 @@ Responded to feedback by shifting AllEvent list to separate activity/screen to r
 * Longfei: Design new database structure for notifications, and continue working on reading data from database. 
 * Peilun: Integration to be able to read/write event data from database. Add intent tests for existing requirements.
 * Steven: Add proper constraints.
+* Fixed bottom navigation bar to navigate between the 4 Lists and added unit tests for to ensure the lists are populated correctly.
    
 # Sprint 3: November 1-8
 ## User stories are planned
 * LongFei: Continue working on the database and help with frontend integration of user operations. 
 * Peilun ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)), ([US 02.03.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/22)), ([US 02.02.03] (https://github.com/CMPUT301F24T63/lucky-omelet/issues/44))
 Added ability to read/write event data from database, Added intent tests for functionality.
-* Reuben ([US 02.05.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/27)), ([US 02.06.04](https://github.com/CMPUT301F24T63/lucky-omelet/issues/31))
+* Reuben ([US 02.05.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/27)), ([US 02.06.04](https://github.com/CMPUT301F24T63/lucky-omelet/issues/31)) Add functionality in Chosen List to draw replacement applicants from the waiting list using the ReRoll button. Implement functionality to allow organizers to cancel entrants from the chosen list that did not sign up for the event. 
 * Steven  ([US 01.04.03 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/10)),([US 01.04.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/8)),([US 01.04.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/9)),([US 01.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/3)),([US 01.02.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/4)),([US 02.05.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/25)),([US 02.07.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/32)),([US 02.07.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/33)),([US 02.07.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/34))
 * Weibo: XML
 * Zhen: UML diagram. 
@@ -94,6 +95,7 @@ Added ability to read/write event data from database, Added intent tests for fun
 * Longfei: After debugging with Steven, database writing and reading are fully functional. Help with frontend development. 
 * Peilun: Added ability to read/write Event activity with help from Longfei. Added intent tests for completed functionality.
 * Steven: Implement create/edit/view user/facility profile, notification list, notify button, notification setting button, event list screen, and also fixed the problems in Event creation.
+* Reuben: Ensured the Reroll button worked properly to draw replacements from chosen list and added functionality to cancel entrants that did not sign up for the event from the Chosen List  and move them to the cancelled list by long-pressing on the entrant. Also tested the code with the Database after it was completely initialized.
 ### Work not completed
 * Add notification setting field in User class
 * Add waiting list limit
@@ -101,4 +103,5 @@ Added ability to read/write event data from database, Added intent tests for fun
 * Longfei: Notification database structure should allow multiple notifications for one user:event pair.  
 * Peilun: Transferring previous functionality to new design (input validation, UI decluttering)
 * Steven: Check empty string, maybe add some test
+* Reuben: Add tests for the new functions.
 * Zhen: UML diagram
