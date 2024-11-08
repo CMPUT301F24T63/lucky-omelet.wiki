@@ -69,5 +69,6 @@
 ### Work completed:
 * Longfei: After debugging with Steven, database writing and reading are fully functional. Help with frontend development. 
 ### Work not completed
+* 
 ### What could be improved?
 * Longfei: Notification database structure should allow multiple notifications for one user:event pair.  
