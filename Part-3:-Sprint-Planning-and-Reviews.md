@@ -44,6 +44,8 @@
 ### Work completed: 
 * Longfei: Backend tests are done; Backend logic is verified. Can correctly write control data to database (except notifications). Mock up data are created. 
 ### Work not completed
+* Code documentation
+* Test cases
 ### What could be improved?
 * Longfei: Design new database structure for notifications, and continue working on reading data from database. 
    
