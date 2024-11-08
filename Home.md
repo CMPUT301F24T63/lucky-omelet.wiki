@@ -22,12 +22,11 @@ We are aiming to make an event-lottery app. It allows users to create an event, 
   - [UI Mockup](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/UI-Mockup-and-Description)
   - [Storyboards](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Storyboard-and-Use-Case-Flows)
   - [CRC Cards](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-2:-CRC-Cards)
-  - [Addressing Feedback](https://github.com/CMPUT301F24T63/lucky-omelet/issues)
   - [Project Board](https://github.com/orgs/CMPUT301F24T63/projects/1)
 * part 3:
-  - [Sprint Planning and Reviews](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-3:-Sprint-Planning-and-Reviews)
+  - [Addressing Feedback](https://github.com/CMPUT301F24T63/lucky-omelet/issues)
   - [UML](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part3-UML)
-
+  - [Sprint Planning and Reviews](https://github.com/CMPUT301F24T63/lucky-omelet/wiki/Part-3:-Sprint-Planning-and-Reviews)
 
 
 
