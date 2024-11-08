@@ -97,5 +97,5 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### What could be improved?
 * Longfei: Notification database structure should allow multiple notifications for one user:event pair.  
 * Peilun: Transferring previous functionality to new design (input validation, UI decluttering)
-* Steven: Check empty string
+* Steven: Check empty string, maybe add some test
 * Zhen: UML diagram
