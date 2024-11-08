@@ -20,12 +20,14 @@ Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEvent
 ### Work completed:
 * LongFei: Work Completed. 
 * Peilun: Interfaces for creating event, showing QR code, and viewing event created load mock data before database is interactable.
+* Steven: Finished more than half of the layouts.
 * Most part of the XML
 ### Work not completed
 * Some part of the implementation of the User story depends on later part implementation and database
 ### What could be improved?
 * LongFei: Need test files to verity the correctness of user operations. 
 * Peilun: Input validation steps (no empty strings except for WaitingList size), adjustments for UI (moving Upload Image button to Creating/Editing Event to free space on View Event). 
+* Steven: proper constraints should be added.
     
 # Sprint 2: October 25-31
 ## User stories are planned
