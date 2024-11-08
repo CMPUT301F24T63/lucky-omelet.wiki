@@ -33,6 +33,7 @@ Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEvent
 * Steven: proper constraints should be added.
 * Reuben: Navigation between Waiting, Selected, Cancelled and Final Lists using the bottom Navigation Bar.
 * Weibo: XML layout and constraint
+* Zhen: The different cases if an user enter the facility page for their different roles
 # Sprint 2: October 25-31
 ## User stories are planned
 * LongFei: Write backend tests to debug and verify backend logic; start integration of Firestore database; create mock up data for frontend testing. 
