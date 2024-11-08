@@ -3,7 +3,7 @@
 * LongFei: Create basic Java Class (Event.java, User.java, Facility.java, Control,java, etc.); understand the logic of the backend and implement user operations in User class. 
 * Peilun: ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)),
 Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEventActivity.java).
-* Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30))
+* Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30)) Create Activities (ChosenListManageActivity.java, WaitingListManageActivity.jave, CancelledListManageActivity.java, FinalListManageActivity.java)
 * Steven: XML
 * Weibo: XML
 * Zhen ([US 02.01.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/19))
