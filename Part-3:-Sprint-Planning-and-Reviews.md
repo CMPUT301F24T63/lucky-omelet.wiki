@@ -54,6 +54,7 @@ Responded to feedback by shifting AllEvent list to separate activity/screen to r
 ### Work completed: 
 * Longfei: Backend tests are done; Backend logic is verified. Can correctly write control data to database (except notifications). Mock up data are created. 
 * Peilun: Interfaces for AllEvents, Map, ManageEventMembers created. Interface is extended (geolocation toggle, input validation, variable display of UI elements). Responded to feedback.
+* Steven: All the layouts are done.
 * Profile action
 * Static Control and mock data
 * Event,facility,user profile and member lists
@@ -64,6 +65,7 @@ Responded to feedback by shifting AllEvent list to separate activity/screen to r
 ### What could be improved?
 * Longfei: Design new database structure for notifications, and continue working on reading data from database. 
 * Peilun: Integration to be able to read/write event data from database. Add intent tests for existing requirements.
+* Steven: Add proper constraints.
    
 # Sprint 3: November 1-8
 ## User stories are planned
