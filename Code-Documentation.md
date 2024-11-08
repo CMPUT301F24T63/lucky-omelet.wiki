@@ -1,1 +1,1 @@
-Link to Javadoc
+[Link to Javadoc](link)
