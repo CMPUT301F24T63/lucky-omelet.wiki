@@ -90,10 +90,12 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### Work completed:
 * Longfei: After debugging with Steven, database writing and reading are fully functional. Help with frontend development. 
 * Peilun: Added ability to read/write Event activity with help from Longfei. Added intent tests for completed functionality.
+* Steven: 
 ### Work not completed
 * Add notification setting field in User class
 * Add waiting list limit
 ### What could be improved?
 * Longfei: Notification database structure should allow multiple notifications for one user:event pair.  
 * Peilun: Transferring previous functionality to new design (input validation, UI decluttering)
+* Steven: Check empty string
 * Zhen: UML diagram
