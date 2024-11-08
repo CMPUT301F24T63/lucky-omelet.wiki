@@ -90,7 +90,7 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### Work completed:
 * Longfei: After debugging with Steven, database writing and reading are fully functional. Help with frontend development. 
 * Peilun: Added ability to read/write Event activity with help from Longfei. Added intent tests for completed functionality.
-* Steven: 
+* Steven: Implement create/edit/view user/facility profile, notification list, notify button, notification setting button, event list screen, and also fixed the problems in Event creation.
 ### Work not completed
 * Add notification setting field in User class
 * Add waiting list limit
