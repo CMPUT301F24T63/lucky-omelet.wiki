@@ -23,6 +23,7 @@ Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEvent
 * Steven: Finished more than half of the layouts.
 * Zhen: Implement the function of the facility
 * Reuben: Activities for chosen list, waiting list, cancelled list and final list were completed and was waiting on database to be interactable to test complete functionality.
+* Weibo: write and fix some XML
 * Most part of the XML
 ### Work not completed
 * Some part of the implementation of the User story depends on later part implementation and database
@@ -31,7 +32,7 @@ Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEvent
 * Peilun: Input validation steps (no empty strings except for WaitingList size), adjustments for UI (moving Upload Image button to Creating/Editing Event to free space on View Event). 
 * Steven: proper constraints should be added.
 * Reuben: Navigation between Waiting, Selected, Cancelled and Final Lists using the bottom Navigation Bar.
-    
+* Weibo: XML layout and constraint
 # Sprint 2: October 25-31
 ## User stories are planned
 * LongFei: Write backend tests to debug and verify backend logic; start integration of Firestore database; create mock up data for frontend testing. 
@@ -58,6 +59,7 @@ Responded to feedback by shifting AllEvent list to separate activity/screen to r
 * Longfei: Backend tests are done; Backend logic is verified. Can correctly write control data to database (except notifications). Mock up data are created. 
 * Peilun: Interfaces for AllEvents, Map, ManageEventMembers created. Interface is extended (geolocation toggle, input validation, variable display of UI elements). Responded to feedback.
 * Steven: All the layouts are done.
+* Weibo: create dialogs for each activity, fix some XML
 * Profile action
 * Static Control and mock data
 * Event,facility,user profile and member lists
@@ -96,6 +98,7 @@ Added ability to read/write event data from database, Added intent tests for fun
 * Peilun: Added ability to read/write Event activity with help from Longfei. Added intent tests for completed functionality.
 * Steven: Implement create/edit/view user/facility profile, notification list, notify button, notification setting button, event list screen, and also fixed the problems in Event creation.
 * Reuben: Ensured the Reroll button worked properly to draw replacements from chosen list and added functionality to cancel entrants that did not sign up for the event from the Chosen List  and move them to the cancelled list by long-pressing on the entrant. Also tested the code with the Database after it was completely initialized.
+* Weibo: understand code; respond to feedback: unify the style and font on each screen, empty string check in dialog; notification button function; correctly define back function in landing page
 ### Work not completed
 * Add notification setting field in User class
 * Add waiting list limit
@@ -105,3 +108,4 @@ Added ability to read/write event data from database, Added intent tests for fun
 * Steven: Check empty string, maybe add some test
 * Reuben: Add some tests.
 * Zhen: UML diagram
+* Weibo: more user input part should be test with unexpected input; write test; the remove button of notification cannot delete data from firestore; manage member list are wrongly stacked causing slow running and unexpected transition animation; maybe add a revert action in notification if mistakenly click button 
