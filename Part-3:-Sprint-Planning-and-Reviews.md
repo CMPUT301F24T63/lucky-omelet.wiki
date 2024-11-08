@@ -21,7 +21,7 @@ Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEvent
 * LongFei: Work Completed. 
 * Peilun: Interfaces for creating event, showing QR code, and viewing event created load mock data before database is interactable.
 * Steven: Finished more than half of the layouts.
-* Zhen: Implement part of the facility
+* Zhen: Implement the function of the facility
 * Reuben: Activities for chosen list, waiting list, cancelled list and final list were completed and was waiting on database to be interactable to test complete functionality.
 * Most part of the XML
 ### Work not completed
