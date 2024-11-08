@@ -1,7 +1,8 @@
 # Sprint 1: October 20-24
 ## User stories are planned
 * LongFei: Create basic Java Class (Event.java, User.java, Facility.java, Control,java, etc.); understand the logic of the backend and implement user operations in User class. 
-* Peilun: ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.01.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)), ([US 02.03.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/22))
+* Peilun: ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.01.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)),
+Create interfaces (CreateEventActivity.java, QRCodeDialogFragment.java,ViewEventActivity.java).
 * Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30))
 * Steven: XML
 * Weibo: XML
@@ -18,16 +19,21 @@
 
 ### Work completed:
 * LongFei: Work Completed. 
+* Peilun: Interfaces for creating event, showing QR code, and viewing event created load mock data before database is interactable.
 * Most part of the XML
 ### Work not completed
 * Some part of the implementation of the User story depends on later part implementation and database
 ### What could be improved?
 * LongFei: Need test files to verity the correctness of user operations. 
+* Peilun: Input validation steps (no empty strings except for WaitingList size), adjustments for UI (moving Upload Image button to Creating/Editing Event to free space on View Event). 
     
 # Sprint 2: October 25-31
 ## User stories are planned
 * LongFei: Write backend tests to debug and verify backend logic; start integration of Firestore database; create mock up data for frontend testing. 
-* Peilun ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.01.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)), ([US 02.03.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/22))
+* Peilun: ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.01.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)), ([US 02.03.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/22)), ([US 02.02.03] (https://github.com/CMPUT301F24T63/lucky-omelet/issues/44))
+Created interfaces (AllEventActivity.java, MapDialogFragment.java, ManageEventMembersDialogFragment.java)
+Extended existing interfaces by adding geolocation toggle, input validation to disallow empty string inputs besides WaitingList size, Added arguments to QRCodeDialog to only display hashcode text and Publish Event button from CreateEventActivity (and not ViewEventActivity).
+Responded to feedback by shifting AllEvent list to separate activity/screen to reduce clutter, shifting Upload Image Button to Creating/Editing Event, Join button is only displayed for non-enrolled Entrants)
 * Reuben ([US 02.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/20)),([US 02.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/28)),([US 02.06.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/29)),([US 02.06.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/30))
 * Steven: XML
 * Weibo: XML
@@ -45,6 +51,7 @@
 
 ### Work completed: 
 * Longfei: Backend tests are done; Backend logic is verified. Can correctly write control data to database (except notifications). Mock up data are created. 
+* Peilun: Interfaces for AllEvents, Map, ManageEventMembers created. Interface is extended (geolocation toggle, input validation, variable display of UI elements). Responded to feedback.
 * Profile action
 * Static Control and mock data
 * Event,facility,user profile and member lists
@@ -54,11 +61,13 @@
 * Test cases
 ### What could be improved?
 * Longfei: Design new database structure for notifications, and continue working on reading data from database. 
+* Peilun: Integration to be able to read/write event data from database. Add intent tests for existing requirements.
    
 # Sprint 3: November 1-8
 ## User stories are planned
 * LongFei: Continue working on the database and help with frontend integration of user operations. 
-* Peilun ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.01.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)), ([US 02.03.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/22))
+* Peilun ([US 02.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/17)),([US 02.01.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 02.02.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/44)), ([US 02.03.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/22)), ([US 02.02.03] (https://github.com/CMPUT301F24T63/lucky-omelet/issues/44))
+Added ability to read/write event data from database, Added intent tests for functionality.
 * Reuben ([US 02.05.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/27)), ([US 02.06.04](https://github.com/CMPUT301F24T63/lucky-omelet/issues/31))
 * Steven  ([US 01.04.03 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/10)),([US 01.04.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/8)),([US 01.04.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/9)),([US 01.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/3)),([US 01.02.02](https://github.com/CMPUT301F24T63/lucky-omelet/issues/4)),([US 02.05.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/25)),([US 02.07.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/32)),([US 02.07.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/33)),([US 02.07.03](https://github.com/CMPUT301F24T63/lucky-omelet/issues/34))
 * Weibo: XML
@@ -76,8 +85,10 @@
 
 ### Work completed:
 * Longfei: After debugging with Steven, database writing and reading are fully functional. Help with frontend development. 
+* Peilun: Added ability to read/write Event activity with help from Longfei. Added intent tests for completed functionality.
 ### Work not completed
 * Add notification setting field in User class
 * Add waiting list limit
 ### What could be improved?
 * Longfei: Notification database structure should allow multiple notifications for one user:event pair.  
+* Peilun: Transferring previous functionality to new design (input validation, UI decluttering)
