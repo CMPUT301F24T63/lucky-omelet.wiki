@@ -118,20 +118,7 @@ Added ability to read/write event data from database, Added intent tests for fun
 * LongFei:
 * Peilun：
 * Reuben：
-* Steven：([US 02.01.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),
-
-([US 01.06.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/14)),
-
-([US 01.06.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)),
-
-([US 02.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/21)),
-
-([US 01.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)),
-([US 01.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)),
-([US 01.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)),
-([US 01.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)),
-([US 01.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)),
-([US 01.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)),
+* Steven：([US 02.01.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 01.06.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/14)), ([US 01.06.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)), ([US 01.03.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/6)), ([US 01.03.03 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/7))
 
 
 
@@ -170,7 +157,7 @@ Added ability to read/write event data from database, Added intent tests for fun
 * LongFei:
 * Peilun：
 * Reuben：
-* Steven：
+* Steven：([US 02.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/21)), ([US 03.03.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/38)), ([US 01.08.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/43))
 * Weibo: 
 * Zhen: 
 
