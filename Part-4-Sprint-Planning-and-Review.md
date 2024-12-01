@@ -39,7 +39,7 @@
 # Sprint 5: November 22-29
 ## User stories are planned
 * LongFei:
-* Peilun：Updating logic, storage, and layout to support time periods (registration periods, event periods).
+* Peilun：Updating logic, storage, and layout to support time periods for events (registration periods, event periods).
 * Reuben：
 * Steven：Improve and debug all previous feature
 * Weibo: 
