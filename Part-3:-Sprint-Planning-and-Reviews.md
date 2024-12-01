@@ -171,6 +171,6 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### Work completed:
 * Longfei: 
 * Peilun: 
-* Steven: Help rebuild the data structure. Debugging for most of the time.
+* Steven: Javadoc, logo. Help rebuild the data structure. Debugging for most of the time.
 * Reuben: 
 * Weibo: 
