@@ -135,11 +135,11 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### Work completed:
 * Longfei: 
 * Peilun: 
-* Steven: generate picture by name, generate qr code, scan qr code and view event detail, warn if event require geo location, read geo location from user, store geoloctions, view locations in map.
+* Steven: generate pictures by name, generate qr code, scan qr code and view event detail, warn if event requires geo-location, read geo location from the user, store geolocations, view locations in the map.
 * Reuben: 
 * Weibo: 
 ### Work not completed
-* 
+* Data in the local machine needs to be updated if there is a change in the database.
 * 
 ### What could be improved?
 * Longfei: 
