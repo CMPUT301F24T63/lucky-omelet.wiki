@@ -113,15 +113,12 @@ Added ability to read/write event data from database, Added intent tests for fun
 * Weibo: more user input part should be test with unexpected input; write test; the remove button of notification cannot delete data from firestore; manage member list are wrongly stacked causing slow running and unexpected transition animation; maybe add a revert action in notification if mistakenly click button; dialog cannot accept too long input
 
 
-# Sprint 4: November 11-20
+# Sprint 4: November 11-21
 ## User stories are planned
 * LongFei:
 * Peilun：
 * Reuben：
 * Steven：([US 02.01.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 01.06.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/14)), ([US 01.06.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)), ([US 01.03.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/6)), ([US 01.03.03 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/7))
-
-
-
 * Weibo: 
 * Zhen: 
 
@@ -138,7 +135,7 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### Work completed:
 * Longfei: 
 * Peilun: 
-* Steven: 
+* Steven: generate picture by name, generate qr code, scan qr code and view event detail, warn if event require geo location, read geo location from user, store geoloctions, view locations in map.
 * Reuben: 
 * Weibo: 
 ### Work not completed
@@ -147,12 +144,12 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### What could be improved?
 * Longfei: 
 * Peilun: 
-* Steven: 
+* Steven: handle the case where qr is invalid, resize image.
 * Reuben: 
 * Zhen: 
 * Weibo: 
 
-# Sprint 5: November 21-29
+# Sprint 5: November 22-29
 ## User stories are planned
 * LongFei:
 * Peilun：
@@ -174,6 +171,6 @@ Added ability to read/write event data from database, Added intent tests for fun
 ### Work completed:
 * Longfei: 
 * Peilun: 
-* Steven: 
+* Steven: Help rebuild the data structure. Debugging for most of the time.
 * Reuben: 
 * Weibo: 
