@@ -111,3 +111,40 @@ Added ability to read/write event data from database, Added intent tests for fun
 * Reuben: Add some tests.
 * Zhen: UML diagram
 * Weibo: more user input part should be test with unexpected input; write test; the remove button of notification cannot delete data from firestore; manage member list are wrongly stacked causing slow running and unexpected transition animation; maybe add a revert action in notification if mistakenly click button; dialog cannot accept too long input
+
+
+# Sprint 4: November 11-29
+## User stories are planned
+* LongFei:
+* Peilun：
+* Reuben：
+* Steven：
+* Weibo: 
+* Zhen: 
+
+
+## Sprint Review
+### Attendance:
+- [x] LongFei
+- [x] Peilun
+- [x] Reuben
+- [x] Steven 
+- [x] Weibo
+- [x] Zhen
+
+### Work completed:
+* Longfei: 
+* Peilun: 
+* Steven: 
+* Reuben: 
+* Weibo: 
+### Work not completed
+* 
+* 
+### What could be improved?
+* Longfei: 
+* Peilun: 
+* Steven: 
+* Reuben: 
+* Zhen: 
+* Weibo: 
