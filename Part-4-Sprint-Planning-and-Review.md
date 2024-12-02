@@ -29,7 +29,7 @@
 * Some activities are not fully real time updating. 
 
 ### What could be improved?
-* Longfei: 
+* Longfei: take advantage of the real time update feature and use it in all available java classes. 
 * Peilun: Warning prompts for second-order effects of delete actions.
 * Steven: handle the case where qr is invalid, resize image.
 * Reuben: displaying the lists in better format (Alphabetical order, search within list)
