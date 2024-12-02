@@ -61,4 +61,4 @@
 * Steven: Javadoc, logo. Help rebuild the data structure. Debugging for most of the time.
 * Reuben: 
 * Weibo: 
-* Zhen: UML diagram, Update the colour of UI to solve the issue of Layout improvement of colour, delete the search bar in unnecessary XML
+* Zhen: UML diagram, Update the colour of UI to solve the issue of Layout improvement of colour, delete the search bar in unnecessary XML, update the storyboard of admin
