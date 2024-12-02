@@ -4,7 +4,7 @@
 * Peilun：([US 03.01.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/35)), ([US 03.02.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/36)), ([US 03.07.01](https://github.com/orgs/CMPUT301F24T63/projects/1/views/1?pane=issue&itemId=82969279&issue=CMPUT301F24T63%7Clucky-omelet%7C42)). Added Admin deletion functionality for events, facilities, and profiles through delete ImageButtons and long-press on list entries. 
 * Reuben：([US 03.04.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/39)), ([US 03.06.01](https://github.com/CMPUT301F24T63/lucky-omelet/issues/40)) Implemented features for admin to view facilities on long-press of facilities icon in the landing page and to view users by long-pressing profile icon on landing page 
 * Steven：([US 02.01.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 01.06.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/14)), ([US 01.06.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)), ([US 01.03.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/6)), ([US 01.03.03 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/7)),([US 02.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/21)), ([US 03.03.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/38)), ([US 01.08.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/43))
-* Weibo: image uploading for event, profile; unify and adjust the constraint of UI
+* Weibo: image uploading for event, profile; store image in firebase; unify and adjust the constraint of UI
 * Zhen: update the storyboard of entrant, UML diagram
 
 
@@ -22,7 +22,7 @@
 * Peilun: Remove events, facilities, profiles in two ways (longpress on list items, "Trash Can Delete Icon") on respective view pages.
 * Steven: generate pictures by name, generate qr code, scan qr code and view event detail, warn if event requires geo-location, read geo location from the user, store geolocations, view locations in the map.
 * Reuben: Long-press to view facilities list and users list for admin.
-* Weibo: image uploading for event, profile; unify and adjust the constraint of UI
+* Weibo: image uploading for event, profile; store image in firebase; unify and adjust the constraint of UI
 * Zhen: update the storyboard of entrant
 
 ### Work not completed
