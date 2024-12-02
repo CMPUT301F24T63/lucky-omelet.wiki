@@ -5,7 +5,7 @@
 * Reuben：
 * Steven：([US 02.01.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/18)),([US 01.06.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/14)), ([US 01.06.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/15)), ([US 01.03.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/6)), ([US 01.03.03 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/7)),([US 02.02.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/21)), ([US 03.03.02 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/38)), ([US 01.08.01 ](https://github.com/CMPUT301F24T63/lucky-omelet/issues/43))
 * Weibo: 
-* Zhen: Storyboard update, UML diagram
+* Zhen: update the storyboard of entrant, UML diagram
 
 
 ## Sprint Review
@@ -23,7 +23,7 @@
 * Steven: generate pictures by name, generate qr code, scan qr code and view event detail, warn if event requires geo-location, read geo location from the user, store geolocations, view locations in the map.
 * Reuben: 
 * Weibo: 
-* Zhen: Storyboard update.
+* Zhen: update the storyboard of entrant
 
 ### Work not completed
 * Data in the local machine needs to be updated if there is a change in the database.
