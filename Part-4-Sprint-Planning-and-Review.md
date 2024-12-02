@@ -21,7 +21,7 @@
 * Longfei: 
 * Peilun: Remove events, facilities, profiles in two ways (longpress on list items, "Trash Can Delete Icon") on respective view pages.
 * Steven: generate pictures by name, generate qr code, scan qr code and view event detail, warn if event requires geo-location, read geo location from the user, store geolocations, view locations in the map.
-* Reuben: 
+* Reuben: Long-press to view facilities list and users list for admin.
 * Weibo: 
 * Zhen: update the storyboard of entrant
 
@@ -32,7 +32,7 @@
 * Longfei: 
 * Peilun: Warning prompts for second-order effects of delete actions.
 * Steven: handle the case where qr is invalid, resize image.
-* Reuben: 
+* Reuben: displaying the lists in better format (Alphabetical order, search within list)
 * Zhen: Storyboard update
 * Weibo: 
 
@@ -40,7 +40,7 @@
 ## User stories are planned
 * Longfei:
 * Peilun：Updating logic, storage, and layout to support time periods for events (registration periods, event periods).
-* Reuben：
+* Reuben：Updated facilities and users list for admin to now include searching within the list and list is sorted in alphabetical order. Fixed real-time updating of Waiting List, Selected List, Cancelled List, Final List on reroll and deleting from the lists to update in real-time with the firestore database. Added javadoc comments for codebase.
 * Steven：Improve and debug all previous feature
 * Weibo: 
 * Zhen: UML diagram, Update the colour of UI, delete the search bar in unnecessary XML
@@ -59,6 +59,6 @@
 * Longfei: 
 * Peilun: Added registration period and event period fields to CreateEventDialog, EditEventDialog. Added input validation to enforce date logic (ie registrationStart before registrationEnd before eventStart before eventEnd). Addressed feedback to make CreateEventDialog and EditEventDailog text and windows to be more readable. Updated Organizer Storyboard and Use Case Flows and UI Mockup to match final UI with screenshots. 
 * Steven: Javadoc, logo. Help rebuild the data structure. Debugging for most of the time.
-* Reuben: 
+* Reuben: Fixed real-time updates for the 4 lists and added javdoc comments for entire codebase.
 * Weibo: 
 * Zhen: UML diagram, Update the colour of UI to solve the issue of Layout improvement of colour, delete the search bar in unnecessary XML, update the storyboard of admin
