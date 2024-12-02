@@ -102,7 +102,8 @@ Added ability to read/write event data from database, Added intent tests for fun
 * Reuben: Ensured the Reroll button worked properly to draw replacements from chosen list and added functionality to cancel entrants that did not sign up for the event from the Chosen List  and move them to the cancelled list by long-pressing on the entrant. Also tested the code with the Database after it was completely initialized.
 * Weibo: understand code; respond to feedback: unify the style and font on each screen; empty string check in dialog; notification button function; correctly define back function in landing page
 ### Work not completed
-* Send system wide notification to the user. 
+* Add notification setting field in User class
+* Add waiting list limit
 ### What could be improved?
 * Longfei: Notification database structure should allow multiple notifications for one user:event pair.  
 * Peilun: Transferring previous functionality to new design (input validation, UI decluttering)
